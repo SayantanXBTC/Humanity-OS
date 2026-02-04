@@ -1,0 +1,89 @@
+/* src/pages/Carbon.css */
+
+.carbon-wrapper {
+  max-width: 900px;
+  margin: auto;
+  padding: 120px 20px;
+  color: white;
+  text-align: center;
+}
+
+/* Large sleek input */
+.large-input {
+  width: 100%;
+  font-size: 20px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.12);
+  color: white;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.large-input:focus {
+  box-shadow: 0 0 25px rgba(0, 150, 255, 0.4);
+}
+
+/* Buttons */
+.primary-btn {
+  background: #3b82f6;
+  padding: 12px 26px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  background: #60a5fa;
+}
+
+.danger-btn {
+  background: #ef4444;
+  padding: 12px 26px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.danger-btn:hover {
+  transform: translateY(-2px);
+  background: #f87171;
+}
+
+/* Card styling matches home page */
+.card {
+  background: rgba(255,255,255,0.09);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.15);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  animation: fadeIn 1.2s ease;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.h1 {
+  font-size: 44px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.muted {
+  opacity: 0.7;
+  font-size: 15px;
+}

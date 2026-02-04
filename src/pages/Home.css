@@ -1,0 +1,229 @@
+/* === GLOBAL WRAPPER === */
+.home-wrapper {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === BACKGROUND === */
+.earth-bg {
+  position: fixed;
+  inset: 0;
+  background-image: url("https://images.pexels.com/photos/2422/sky-earth-galaxy-universe.jpg");
+  background-size: cover;
+  background-position: center;
+  animation: moveEarth 60s linear infinite;
+  filter: brightness(0.3);
+  z-index: -3;
+}
+
+@keyframes moveEarth {
+  0% {
+    transform: scale(1.2);
+  }
+  50% {
+    transform: scale(1.25) translate(-20px, -20px);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+     -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  z-index: -2;
+}
+
+/* === PAGE CONTENT === */
+.home-container {
+  padding-top: 160px;
+  padding-bottom: 80px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  color: white;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 800;
+  text-shadow: 0 0 30px #64ffe4;
+  animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0% {
+    opacity: 0.7;
+    text-shadow: 0 0 18px #3ffffa;
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 40px #8affeb;
+  }
+  100% {
+    opacity: 0.7;
+    text-shadow: 0 0 18px #3ffffa;
+  }
+}
+
+.hero-subtitle {
+  font-size: 22px;
+  margin-top: 15px;
+  opacity: 0.85;
+}
+
+.green {
+  color: #21e08b;
+  font-weight: bold;
+}
+
+.blue {
+  color: #61a8ff;
+  font-weight: bold;
+}
+
+/* === BUTTONS === */
+.action-buttons {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 16px 40px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: 0.3s ease;
+}
+
+.btn-green {
+  background: linear-gradient(135deg, #1cc662, #8df8bb);
+}
+
+.btn-blue {
+  background: linear-gradient(135deg, #3182f6, #90c9ff);
+}
+
+.btn-muted{
+    background: linear-gradient(135deg, #225193,#fff);
+}
+
+.btn:hover {
+  transform: translateY(-6px) scale(1.04);
+}
+
+/* === CARDS === */
+.card-grid {
+  margin-top: 50px;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.13);
+  padding: 28px;
+  border-radius: 18px;
+     -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* === ANIMATIONS === */
+.fade {
+  animation: fadeIn 1s ease forwards;
+}
+
+.fade-slow {
+  animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ==========================================
+   HOME RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+
+  .btn {
+    padding: 14px 28px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-container {
+    padding-top: 140px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-title {
+    font-size: 32px;
+  }
+}
+@media (max-width: 600px) {
+  .earth-bg {
+    background-position: top;
+    animation: none; /* disable heavy animation for low-end phones */
+    filter: brightness(0.35);
+  }
+}

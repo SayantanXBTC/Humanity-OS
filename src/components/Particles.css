@@ -1,0 +1,26 @@
+#particle-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.6), rgba(180,240,255,0.25));
+  filter: blur(2px);
+  transform: translateY(0);
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(-150vh) scale(0.5); opacity: 0; }
+}
+
+/* hide particles on very small devices for perf */
+@media (max-width: 420px) {
+  #particle-container { display: none; }
+}

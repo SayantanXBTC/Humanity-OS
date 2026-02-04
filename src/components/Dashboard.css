@@ -1,0 +1,74 @@
+/* Dashboard main wrapper should have a dark-transparent layer */
+.dashboard {
+  width: 100%;
+  max-width: 1150px;
+  margin: 40px auto;
+  padding: 30px;
+
+  position: relative;
+  z-index: 5;
+
+  background: rgba(10, 12, 20, 0.55);
+  -webkit-backdrop-filter: blur(25px) saturate(150%);
+  backdrop-filter: blur(25px) saturate(150%);
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 700;
+  color: #e8f7ff;
+  margin-top: 40px; 
+  margin-bottom: 10px;
+  text-shadow: 0 0 12px rgba(138, 180, 255, 0.7);
+}
+
+/* Grid layout */
+.dashboard-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 26px;
+}
+
+/* Glass card style */
+.glass-card {
+  background: rgba(20, 20, 30, 0.65);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+  z-index: 6;
+}
+
+/* Chart area */
+.chart {
+  height: 260px;
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #d7e8ff;
+  font-weight: 600;
+}
+
+.big-score {
+  font-size: 48px;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 700;
+  color: #c8ffd6;
+  text-shadow: 0 0 16px rgba(120, 255, 120, 0.6);
+}
+
+.empty {
+  text-align: center;
+  margin-top: 50px;
+  opacity: 0.7;
+  color: #cbd4e0;
+}

@@ -1,0 +1,130 @@
+/* Remove browser default margins & make background fill screen */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Prevent scroll that causes white bars */
+  background: #000; /* fallback in case image fails */
+  font-family: "Inter", sans-serif;
+}
+
+/* Fullscreen background */
+.auth-page {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  background: url("https://wallpaperaccess.com/full/186464.jpg")
+    center center / cover no-repeat fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0;
+  margin: 0;
+
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+
+  z-index: 1;
+}
+
+/* Center login/signup box */
+.auth-card {
+  width: 380px;
+  padding: 32px 40px;
+
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 22px;
+
+  box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.6);
+  
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+
+  text-align: center;
+  color: #e7f7ff;
+  z-index: 10; /* ensure it's above background */
+}
+
+/* Title */
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Input fields */
+.auth-input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 15px;
+ -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.auth-input::placeholder {
+  color: #d0e7ff;
+}
+
+/* Buttons */
+.auth-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 22px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(90deg, #3ba2ff, #58d8ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.auth-btn:hover {
+  background: linear-gradient(90deg, #4bb5ff, #6be6ff);
+  transform: scale(1.02);
+}
+
+/* Switch between login/signup */
+.auth-switch {
+  margin-top: 16px;
+  color: #d2eaff;
+  font-size: 14px;
+}
+
+.auth-switch span {
+  color: #6fc5ff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-switch span:hover {
+  text-decoration: underline;
+}
+
+/* Globe/icon */
+.auth-logo {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
