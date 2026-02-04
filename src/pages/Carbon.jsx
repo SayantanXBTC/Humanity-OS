@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import { saveDoc, getAllDocs, onSync, clearAll } from "../lib/pouch.js";
 import { carbonScore } from "../lib/carbon.js";
 import { showToast } from "../components/Toast.jsx";
-import "./Carbon.css";
+import "./carbon.css";
 
 export default function Carbon() {
   const [value, setValue] = useState("");

@@ -1,6 +1,6 @@
 // src/pages/Login.jsx
 import React, { useState } from "react";
-import "./auth.css";
+import "./Auth.css";
 
 export default function Login({ onLogin, onNavigate }) {
   const [email, setEmail] = useState("");

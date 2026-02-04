@@ -2,6 +2,10 @@
 
 A comprehensive wellness and environmental awareness platform built with React and modern web technologies. Humanity OS combines mental health tracking, carbon footprint monitoring, and AI-powered assistance to help users maintain both personal well-being and environmental consciousness.
 
+## Live Demo
+
+**[View Live Application](https://humanity-os.netlify.app)**
+
 ## Overview
 
 Humanity OS is designed as a holistic platform that addresses two critical aspects of modern life: personal mental health and environmental responsibility. The application provides users with tools to track their emotional well-being, monitor their carbon footprint, and receive personalized guidance through an integrated AI assistant.
